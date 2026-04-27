@@ -1,0 +1,53 @@
+{
+  "name": "@munesoft/validatex",
+  "version": "1.0.0",
+  "description": "The simplest and most powerful schema validation library for JavaScript & TypeScript",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.esm.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest --coverage",
+    "bench": "ts-node benchmarks/index.ts",
+    "lint": "eslint src --ext .ts"
+  },
+  "keywords": [
+    "validation",
+    "schema",
+    "typescript",
+    "json",
+    "api",
+    "env",
+    "form",
+    "zod",
+    "ajv"
+  ],
+  "author": "Munesoft",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/munesoft/validatex"
+  },
+  "bugs": {
+    "url": "https://github.com/munesoft/validatex/issues"
+  },
+  "homepage": "https://github.com/munesoft/validatex#readme"
+}
